@@ -4,7 +4,7 @@
 
 ![Version](https://img.shields.io/badge/version-7.0.17-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.13.5-brightgreen.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-red.svg)](LICENSE.txt)
 ![GPU](https://img.shields.io/badge/GPU-accelerated-orange.svg)
 
 **A professional GPU-accelerated system for detecting counterfeit integrated circuits using intelligent OCR with auto-orientation, manufacturer marking validation, and datasheet verification.**
@@ -889,7 +889,7 @@ Ic_detection/
 │
 ├── Documentation
 │   ├── README.md                          # This file
-│   └── LICENSE.txt                        # MIT License
+│   └── LICENSE.txt                        # MITNC-1.0
 │
 ├── Dependencies
 │   └── requirements_production.txt        # Python packages list
@@ -1212,31 +1212,9 @@ All research papers are referenced in the implementation and available for revie
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+Original project material is under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE.txt). Third-party terms are unchanged.
 
-```
-MIT License
 
-Copyright (c) 2025 Ross
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
 
 See [LICENSE.txt](LICENSE.txt) for full details.
 
